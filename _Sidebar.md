@@ -10,8 +10,25 @@
 
 ## Settings
 
-- [[App Settings]]
 - [[Configuration Settings]]
+  - [[SiteId]]
+  - [[Remote Hermes HTTP]]
+  - [[MQTT]]
+  - [[Wake Word]]
+  - [[Speech to Text]]
+  - [[Intent Recognition]]
+  - [[Text to Speech]]
+  - [[Audio Playing]]
+  - [[Dialog Management]]
+  - [[Handle Intent]]
+- [[App Settings]]
+  - [[Background]]
+  - [[Microphone Overlay]]
+  - [[Indication]]
+  - [[Device]]
+  - [[Automatic Silence Detection]]
+  - [[Log Settings]]
+  - [[Save and Restore Settings]]
 
 ## About
 
