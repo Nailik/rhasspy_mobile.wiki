@@ -13,6 +13,7 @@
 - [[Configuration Settings]]
   - [[SiteId]]
   - [[Remote Hermes HTTP]]
+  - [[Webserver]]
   - [[MQTT]]
   - [[Wake Word]]
   - [[Speech to Text]]
