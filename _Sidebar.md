@@ -5,8 +5,8 @@
 
 ## APIs
 
-- [[HTTP API]]
-- [[MQTT API]]
+- [[Http Api]]
+- [[MQTT Api]]
 
 ## Settings
 
