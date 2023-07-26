@@ -1,6 +1,6 @@
 # Http Api
 
-The HTTP API consits of a WebServer receiving calls and a Client making calls to various endpoints. </br>More information can be
+The HTTP API consits of a WebServer receiving calls and a Client making calls to various endpoints. < br/> More information can be
 found on the [rhasspy http api documentation](https://rhasspy.readthedocs.io/en/latest/reference/#http-api).
 
 ## WebServer Route
