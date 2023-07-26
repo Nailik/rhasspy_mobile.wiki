@@ -1,8 +1,8 @@
 # MQTT Api
 
-The MQTT API subscribes and publishes to a given in MQTT Broker. </br> More information can be
+The MQTT API subscribes and publishes to a given in MQTT Broker. <br /> More information can be
 found on the [rhasspy mqtt api documentation](https://rhasspy.readthedocs.io/en/latest/reference/#mqtt-api).
-</br> Some topics limited in functionality, Unsupported means that those values are ignored.
+<br /> Some topics limited in functionality, Unsupported means that those values are ignored.
 SiteId has to match the siteId in the App  Configuration in order for any topic to be recognized.
 If there is a running session also the sessionId has to mach the current session depending on the selected Dialog Management.
 
