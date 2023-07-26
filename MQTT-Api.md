@@ -8,7 +8,7 @@ If there is a running session also the sessionId has to mach the current session
 
 ## Subscription Topics
 
-Those topics are subscribed to and result in an Event that is consumed by the [[DialogManagement]]? 
+Those topics are subscribed to and result in an Event that is consumed by the [[Dialog Management]]?
 or Settings are changed (Settings -> Device).
 The official [rhasspy mqtt api documentation](https://rhasspy.readthedocs.io/en/latest/reference/#mqtt-api)
 contains more data, those that is not listed here is currently being ignored.
