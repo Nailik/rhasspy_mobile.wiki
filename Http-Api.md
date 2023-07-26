@@ -5,7 +5,7 @@ found on the [rhasspy http api documentation](https://rhasspy.readthedocs.io/en/
 
 ## WebServer Route
 
-Calls to the WebServer result in an Event that is consumed by the [[DialogManagement]]?
+Calls to the WebServer result in an Event that is consumed by the [[Dialog Management]]?
 or Settings are changed (Settings -> Device). </br> It's also possible to send any request as defined in [[MQTT Api]]
 
 | Path                      | Type | Data                             | Event              | Settings                                                 |
