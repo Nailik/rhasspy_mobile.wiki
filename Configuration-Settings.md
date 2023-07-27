@@ -11,6 +11,7 @@ The site ID is used for [[Mqtt]] and [[Dialog Management]].
 - [[Mqtt]] ([[Mqtt Api]])
 - [[Wake Word]]
 - [[Speech To Text]]
+- [[Intent Recognition]]
 - [[Text To Speech]]
 - [[Audio Playing]]
 - [[Dialog Management]]
