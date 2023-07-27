@@ -1,11 +1,10 @@
-# Audio Playing Service
+# Text To Speech Service
 
-This service is playing audio for the Event `PlayAudio`.
+This service is is used to translate text to speech when [[Http Api]] `/api/say` or [[Mqtt Api]] `hermes/tts/say` is called.
 <br/>The following options are available:
 
-| Option             | Information                                                                                                                | 
-|--------------------|----------------------------------------------------------------------------------------------------------------------------|
-| Local              | Plays audio on the mobile phone <br/>`Sound` like music <br/>`Notification` like messages                                  | 
-| Remote HTTP        | [[Http Api]] `/api/play-wav` <br/>custom url                                                                               | 
-| Remote Hermes MQTT | [[Mqtt Api]] `hermes/audioServer/<siteId>/playBytes/<requestId>`<br/> `siteId` as selected <br/>`requestId` uuid generated | 
-| Disabled           | Ignores the Event                                                                                                          | 
+| Option             | Information                                        | 
+|--------------------|----------------------------------------------------|
+| Remote HTTP        | [[Http Api]] `/api/speech-to-text` <br/>custom url | 
+| Remote Hermes MQTT | [[Mqtt Api]] `hermes/tts/say`                      | 
+| Disabled           | Ignores the Event                                  | 
