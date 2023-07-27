@@ -3,14 +3,14 @@
 This service handles incoming messages as defined in [[Http Api]].
 <br/>The following settings are available:
 
-| Setting           | Information    | 
-|-------------------|----------------|
-| Enable            |                | 
-| Port              |                | 
-| SSL               | [[Enable SSL]] | 
-| KeyStore Password |                | 
-| Key Alias         |                | 
-| Key Password      |                |
+| Setting           | Information | 
+|-------------------|-------------|
+| Enable            |             | 
+| Port              |             | 
+| SSL               | see below   | 
+| KeyStore Password |             | 
+| Key Alias         |             | 
+| Key Password      |             |
 
 ## Enable SSL
 
