@@ -10,7 +10,6 @@
 ## Settings
 
 - [[Configuration Settings]]
-  - [[SiteId]]
   - [[Remote Hermes HTTP]]
   - [[Webserver]]
   - [[MQTT]]
