@@ -19,7 +19,7 @@
   - [[Text to Speech]]
   - [[Audio Playing]]
   - [[Dialog Management]]
-  - [[Handle Intent]]
+  - [[Intent Handling]]
 - [[App Settings]]
   - [[Background]]
   - [[Microphone Overlay]]
