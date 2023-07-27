@@ -19,12 +19,12 @@ Internet access is once required to verify the AccessKey.
 
 ### Settings
 
-| Setting            | Information                                                                        | 
-|--------------------|------------------------------------------------------------------------------------|
-| AccessKey          | required to initialize PicoVoice                                                   | 
-| Language           | needs to match the Keyword Language                                                | 
-| WakeWord           | Multiple WakeWords with different sensitivities are possible                       | 
-| WakeWord (Default) | Predefined WakeWords on the selected language                                      | 
+| Setting            | Information                                                                       | 
+|--------------------|-----------------------------------------------------------------------------------|
+| AccessKey          | required to initialize PicoVoice                                                  | 
+| Language           | needs to match the Keyword Language                                               | 
+| WakeWord           | Multiple WakeWords with different sensitivities are possible                      | 
+| WakeWord (Default) | Predefined WakeWords on the selected language                                     | 
 | WakeWord (Custom)  | Custom generated WakeWords,<br/>activate only the ones with the correct language! | 
 
 
