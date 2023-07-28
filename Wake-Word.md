@@ -9,6 +9,8 @@ This service is is used to listen to a WakeWord while in `Idle` State.
 | UDP Audio (Output) | Sends audio chunks to via UDP                              | 
 | Disabled           | Nothing                                                    | 
 
+<br/>
+
 ## Porcupine (local)
 
 Porcupine recognized the Wake Word locally on your device without sending data to the internet.<br/>
@@ -38,6 +40,8 @@ Internet access is once required to verify the AccessKey.
 5. When initially saving the Configuration it's necessary to have internet access because the
    AccessKey is checked by Porcupine
 
+<br/>
+
 ## MQTT
 
 The MQTT option doesn't record audio, it awaits that some external device sends a message on the
@@ -45,6 +49,8 @@ topic
 `hermes/hotword/<wakewordId>/detected` as defined in [[Mqtt Api]].< /br>
 There is more information in the
 official [Rhasspy Docs](https://rhasspy.readthedocs.io/en/latest/wake-word/#:~:text=no-,MQTT/Hermes,-Rhasspy%20listens%20for).
+
+<br/>
 
 ## UDP-Audio (Output)
 
