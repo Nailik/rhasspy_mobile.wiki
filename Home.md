@@ -27,7 +27,7 @@ I am also happy for any feedback.
 For setup of server and satellite configuration check the official documentation
 of [Rhasspy](https://rhasspy.readthedocs.io/en/latest/tutorials/#server-with-satellites).
 
-<img src="https://github.com/Nailik/rhasspy_mobile/tree/master/documentation/images/header.png" height="250" style="border-radius:25px">
+<img src="https://github.com/Nailik/rhasspy_mobile/blob/master/documentation/images/header.png" height="250" style="border-radius:25px">
 
 ## Main features
 
