@@ -1,5 +1,3 @@
-# Http Api
-
 The HTTP API consists of a WebServer receiving calls and a Client making calls to various
 endpoints. <br/> More information can be
 found on
