@@ -13,7 +13,7 @@ This service is is used to listen to a WakeWord while in `Idle` State.
 
 <br/>
 <br/>
-##  Porcupine (local)
+## Porcupine (local)
 
 Porcupine recognized the Wake Word locally on your device without sending data to the internet.<br/>
 Internet access is once required to verify the AccessKey.
