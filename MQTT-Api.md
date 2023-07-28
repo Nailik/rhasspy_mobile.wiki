@@ -1,5 +1,3 @@
-# MQTT Api
-
 The MQTT API subscribes and publishes to a given in MQTT Broker.<br/>More information can be
 found on
 the [rhasspy mqtt api documentation](https://rhasspy.readthedocs.io/en/latest/reference/#mqtt-api).<br/>
