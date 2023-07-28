@@ -27,11 +27,7 @@
   - [[Indication]]
   - [[Device]]
   - [[Audio Focus]]
-  - [[Audio Recorder]]]
+  - [[Audio Recorder]]
   - [[Automatic Silence Detection]]
   - [[Log Settings]]
   - [[Save and Restore Settings]]
-
-## About
-
-- [[About]]
