@@ -1,6 +1,6 @@
 # Indication
 
-Indicates `State` of [[DialogManagement]].
+Indicates `State` of [[Dialog Management]].
 
 | Setting         | Information                                      | 
 |-----------------|--------------------------------------------------|
