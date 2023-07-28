@@ -1,5 +1,3 @@
-# Audio Recorder
-
 Can be set by calling [[Webserver]] ([[HttpApi]]) or [[MqttApi]].
 
 | Setting    | Information                                      | 
