@@ -1,5 +1,3 @@
-# Audio Focus
-
 Allows Rhasspy to pause and resume or decrease the volume of other audio
 streams such as music or videos.
 
