@@ -1,4 +1,4 @@
-# Audio Playing Service
+# Configuration Settings
 
 ## site ID
 
