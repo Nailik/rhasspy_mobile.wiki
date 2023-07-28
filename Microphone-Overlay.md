@@ -1,5 +1,3 @@
-# Microphone Overlay
-
 Requires overlay permission<br/>
 Display over other apps -> Rhasspy -> Allow display over other apps
 
