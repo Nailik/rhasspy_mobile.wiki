@@ -1,5 +1,3 @@
-# Indication
-
 Indicates `State` of [[Dialog Management]].
 
 | Setting         | Information                                      | 
