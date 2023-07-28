@@ -1,5 +1,3 @@
-# io
-
 This service is is used to listen to a WakeWord while in `Idle` State.
 <br/>Best used with [[Background]] Services enabled to ensure WakeWord is running in background.
 <br/>The following options are available:
@@ -10,9 +8,6 @@ This service is is used to listen to a WakeWord while in `Idle` State.
 | MQTT               | awaits [[Mqtt Api]] `hermes/hotword/<wakewordId>/detected` | 
 | UDP Audio (Output) | Sends audio chunks to via UDP                              | 
 | Disabled           | Nothing                                                    | 
-
-<br/>
-<br/>
 
 ## Porcupine (local)
 
@@ -43,8 +38,6 @@ Internet access is once required to verify the AccessKey.
 5. When initially saving the Configuration it's necessary to have internet access because the
    AccessKey is checked by Porcupine
 
-<br/>
-<br/>
 ## MQTT
 
 The MQTT option doesn't record audio, it awaits that some external device sends a message on the
@@ -53,8 +46,6 @@ topic
 There is more information in the
 official [Rhasspy Docs](https://rhasspy.readthedocs.io/en/latest/wake-word/#:~:text=no-,MQTT/Hermes,-Rhasspy%20listens%20for).
 
-<br/>
-<br/>
 ## UDP-Audio (Output)
 
 In this configuration the audio is send in small packets to a Udp Port on a specific IP.
