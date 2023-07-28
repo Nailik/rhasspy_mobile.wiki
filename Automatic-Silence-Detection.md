@@ -1,6 +1,6 @@
 # Automatic Silence Detection
 
-Can be set by calling [[Webserver]] ([[HttpApi]]) or [[MqttApi]].<br/>
+Can be set by calling [[Webserver]] ([[Http Api]]) or [[Mqtt Api]].<br/>
 It's possible to test this by using `Audio Level Test` button.
 
 | Setting                         | Information                                                           | 
