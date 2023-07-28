@@ -1,5 +1,3 @@
-# Device
-
 Can be set by calling [[Webserver]] ([[Http Api]]) or [[Mqtt Api]].
 
 | Setting            | Information                    | 
