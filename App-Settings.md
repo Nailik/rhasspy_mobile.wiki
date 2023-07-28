@@ -1,5 +1,3 @@
-# App Settings
-
 - [[Language]]
 - [[Background]]
 - [[Microphone Overlay]]
