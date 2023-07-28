@@ -3,7 +3,7 @@ from [rhasspy-mobile-app](https://github.com/razzo04/rhasspy-mobile-app). The la
 found on the [PlayStore](https://play.google.com/store/apps/details?id=org.rhasspy.mobile.android)
 or in [Releases](https://github.com/Nailik/rhasspy_mobile/releases).
 
-[<img src="https://github.com/Nailik/rhasspy_mobile/tree/master/documentation/images/google-play-badge.png" height="75">](https://play.google.com/store/apps/details?id=org.rhasspy.mobile.android)
+[<img src="https://github.com/Nailik/rhasspy_mobile/blob/master/documentation/images/google-play-badge.png" height="75">](https://play.google.com/store/apps/details?id=org.rhasspy.mobile.android)
 
 ### Supported Devices
 
