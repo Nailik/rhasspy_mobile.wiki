@@ -1,6 +1,7 @@
 # WakeWord Service
 
 This service is is used to listen to a WakeWord while in `Idle` State.
+<br/>Best used with [[Background]] Services enabled to ensure WakeWord is running in background.
 <br/>The following options are available:
 
 | Option             | Information                                                | 
@@ -28,7 +29,6 @@ Internet access is once required to verify the AccessKey.
 | WakeWord (Custom)       | Custom generated WakeWords,<br/>activate only the ones with the correct language!                                                                       | 
 | Audio Recorder Settings | When enabled uses [[Audio Recorder]]<br/>converts SampleRate and Channel to Porcupine Format<br/>cannot convert Encoding, should be set to `PCM 16 Bit` | 
 
-
 ### Setup
 
 1. Create a free AccessKey on the [PicoVoice Console](https://console.picovoice.ai/)
@@ -46,9 +46,11 @@ Internet access is once required to verify the AccessKey.
 <br/>
 ## MQTT
 
-The MQTT option doesn't record audio, it awaits that some external device sends a message on the topic 
+The MQTT option doesn't record audio, it awaits that some external device sends a message on the
+topic
 `hermes/hotword/<wakewordId>/detected` as defined in [[Mqtt Api]].< /br>
-There is more information in the official [Rhasspy Docs](https://rhasspy.readthedocs.io/en/latest/wake-word/#:~:text=no-,MQTT/Hermes,-Rhasspy%20listens%20for).
+There is more information in the
+official [Rhasspy Docs](https://rhasspy.readthedocs.io/en/latest/wake-word/#:~:text=no-,MQTT/Hermes,-Rhasspy%20listens%20for).
 
 <br/>
 <br/>
