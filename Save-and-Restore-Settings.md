@@ -1,5 +1,3 @@
-# Save and Restore Setting
-
 When sharing settings files be aware that they can contain sensitive data such as the Password of [[Mqtt]].
 
 | Action  | Information                               | 
