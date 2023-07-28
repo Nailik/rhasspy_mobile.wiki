@@ -1,6 +1,6 @@
 # Device
 
-Can be set by calling [[Webserver]] ([[HttpApi]]) or [[MqttApi]].
+Can be set by calling [[Webserver]] ([[Http Api]]) or [[Mqtt Api]].
 
 | Setting            | Information                    | 
 |--------------------|--------------------------------|
